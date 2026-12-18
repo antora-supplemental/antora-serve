@@ -1,5 +1,7 @@
 = Changelog
 
+See also: https://docs.antora-supplemental.org/home/changelog/[Antora Supplemental Combined Changelog^].
+
 This document tracks published releases. Detail files live under `changelog-details/` when needed.
 
 == Timeline
